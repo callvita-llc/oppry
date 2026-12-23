@@ -18,59 +18,67 @@
   <nav class="wrap"><a href="./">Oppry</a><a href="support.html">Support</a></nav>
 </header>
 <main class="wrap">
-<p class="muted">Last updated: November 5, 2026</p>
+<p class="muted">Last updated: December 23, 2026</p>
 
 <section>
 <h2>In short</h2>
 <ul>
-  <li>We collect what Oppry needs to work: your sign-in details, your family, and your tasks.</li>
+  <li>We collect what Oppry needs to work: your sign-in details, your family, and what you add: tasks, care logs, things, shopping, expenses and Screen Time rules.</li>
+  <li>Some of it can be about health, such as a child's care log or a medicine's doses. We use it only to show it to your family and to remind you.</li>
   <li>We don't sell your data, show ads, or track you across other apps and websites.</li>
-  <li>You can delete your account and its data at any time in the app: Family → Account → Delete account.</li>
+  <li>You can delete your account and its data at any time in the app: open the menu (☰) and tap Delete account.</li>
 </ul>
 </section>
 
 <section>
 <h2>What we collect</h2>
 <h3>Your account</h3>
-<p>Your phone number, used to sign in with a texted code, and the name you give when you sign up. If you sign in with an existing Callvita email account, we use that email address.</p>
+<p>Your phone number, used to sign in with a texted code, and the name you give when you sign up. If you sign up or sign in with email, we use that email address.</p>
 <h3>Your family</h3>
 <p>Your family's name, each member's display name and role (parent or child), and the phone numbers a parent enters to invite someone.</p>
 <h3>Your tasks</h3>
-<p>Tasks and reminders (titles, icons, schedules, points), each time a task is marked done or undone, the amount of water logged with water tasks, and a log of changes (who added, changed or completed a task). Parents in a family can see and edit their children's tasks.</p>
-<h3>What you type into "Describe a task"</h3>
-<p>If you use AI to draft tasks, we keep the request and the drafted tasks, and count requests to apply a daily limit.</p>
+<p>Tasks and reminders (titles, icons, schedules, points), each time a task is marked done or undone, the amount of water logged with water tasks, any photo taken to mark a task done, and a log of changes (who added, changed or completed a task). For a medicine, this includes its name and, if you set them, each dose and its dates. Parents in a family can see and edit their children's tasks.</p>
+<h3>Care Log</h3>
+<p>What a parent, or the child, chooses to log about a child: food, fluids, urine, stool and vomit, with the time, amounts, notes, who logged it, and whether it was reported to the care team. A parent can keep a log for a child who has no Oppry account, using only a name. Parents in the family can see it, and a child can see their own. Oppry doesn't send it to a hospital, doctor or insurer. You can share it yourself from the app.</p>
+<h3>Things, shopping and expenses</h3>
+<p>Things you put away and where, with photos you add. Shopping lists, stores and what was bought before. Expenses, with amounts, shops, dates and receipt photos. Only you see your things and expenses. Your family shares its shopping.</p>
+<h3>Screen Time</h3>
+<p>If a parent turns it on for a child: the rules the parent sets, extra time given, what the child asks for, and the total minutes the phone was used each day. On an iPhone, Apple doesn't share which apps were used or which sites were visited, so we don't receive them. Parents in the family can see this, and so can the child. We use it only to run Screen Time, never for ads. We also keep an Apple notification ID for an iPhone, so a parent's change can reach it.</p>
+<h3>What you ask AI to do</h3>
+<p>If you use an AI box or scan a receipt, we send it to our AI provider (see below) and keep what you choose to save. A scanned receipt is saved with its photo as an expense for you to check. We keep a count of requests to apply a daily limit. Early versions of Oppry also kept the request and the draft, and those are deleted with your account.</p>
 </section>
 
 <section>
 <h2>Health apps</h2>
-<p>Oppry doesn't read from or write to Apple Health or Health Connect. The water amounts you log in Oppry are stored with your tasks, as described above.</p>
+<p>Oppry doesn't read from or write to Apple Health or Health Connect. The water amounts you log in Oppry are stored with your tasks, and your care log is stored as described above.</p>
 </section>
 
 <section>
 <h2>Who else handles your data</h2>
 <p>We use these service providers, only to run Oppry:</p>
 <ul>
-  <li><strong>Amazon Web Services (Amazon Cognito):</strong> sign-in, and the texted sign-in codes.</li>
-  <li><strong>ClickSend:</strong> sends the invite text when a parent invites someone by phone number.</li>
-  <li><strong>Anthropic (Claude AI):</strong> drafts tasks when you use "Describe a task". It receives what you type, the names in your family and their current task titles. Oppry asks before sending anything to it, and you can use the app without it.</li>
+  <li><strong>Amazon Web Services (Amazon Cognito):</strong> sign-in and the texted sign-in codes, passing data between the app and our server, and storing photos and backups.</li>
+  <li><strong>Text message providers (ClickSend, and a local one for Egyptian numbers):</strong> send the invite text when a parent invites someone by phone number.</li>
+  <li><strong>Apple:</strong> delivers Screen Time changes to a child's iPhone.</li>
+  <li><strong>Anthropic (Claude AI):</strong> reads what you type in an AI box and drafts tasks, care log entries, things or shopping items, or changes to them. It also reads receipt photos you scan. For tasks it also gets the names in your family, current task titles, and the details of a task you ask it to change, including a medicine's doses. For receipts and shopping it also gets your shopping list, what you bought before, your stores, or your expense books and categories. For the care log it gets only your words and the date and time. We don't add the child's name, but it is sent if you type it. Oppry asks before the first use, separately for what you type, receipt photos and the care log, and you can use the app without it.</li>
 </ul>
 <p>We don't sell or rent your data, and we don't share it with advertisers or data brokers. We may disclose data if the law requires it.</p>
 </section>
 
 <section>
 <h2>How long we keep it</h2>
-<p>We keep your data while your account exists. When you delete your account in the app, we delete your tasks, history, points, activity, AI requests and the invite you joined with, and take you out of your family (the family itself is deleted when its last member leaves). Your sign-in is deleted too, unless the same login is also used for the Callvita app.</p>
+<p>We keep your data while your account exists, or until you delete it in the app. When you delete your account, we delete your tasks, history, points, activity, things, expenses, photos, AI requests, Screen Time data, your own care log and the invite you joined with, and take you out of your family. What the family shares stays with the family: its shopping lists, stores and what was bought before, and care log entries you made for a child, without your name. The family itself, with its care logs and shopping, is deleted when its last member leaves. Copies can stay in our backups for about 30 days. Your sign-in is deleted too, unless the same login is also used for the Callvita app.</p>
 <p>To ask for deletion another way, or for a copy of your data, email <a href="mailto:support@callvita.com">support@callvita.com</a>.</p>
 </section>
 
 <section>
 <h2>Children</h2>
-<p>Oppry is built for families: a parent sets it up and invites their children, and parents can see and manage their children's tasks. If you're under 13, a parent should set up Oppry for you. If you believe a child has given us information without a parent's consent, email <a href="mailto:support@callvita.com">support@callvita.com</a> and we'll delete it.</p>
+<p>Oppry is built for families: a parent sets it up and invites their children, and parents can see and manage their children's tasks, care log and Screen Time. If you're under 13, a parent should set up Oppry for you. If you believe a child has given us information without a parent's consent, email <a href="mailto:support@callvita.com">support@callvita.com</a> and we'll delete it.</p>
 </section>
 
 <section>
 <h2>Security</h2>
-<p>Data travels between the app and our servers over encrypted connections, and only signed-in family members can see a family's data.</p>
+<p>Data travels between the app and our servers over encrypted connections, and only signed-in family members can see a family's data. Photos open only through links that expire.</p>
 </section>
 
 <section>
